@@ -21,7 +21,8 @@
 * the advantage of "no-Jooq" idea is possible avoiding of SQL recompilation (reuse
   of prepared statements?)
 
-
+* the "no-Jooq" may turn out to be even more friendly to custom RDBMS syntax than Jooq,
+  e.g. for querying full-text search indexes
 
 
 
