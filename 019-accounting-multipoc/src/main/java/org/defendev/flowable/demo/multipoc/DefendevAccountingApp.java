@@ -27,7 +27,9 @@ public class DefendevAccountingApp {
     public static void main(String[] args) {
         new SpringApplicationBuilder(DefendevAccountingApp.class)
             .web(WebApplicationType.SERVLET)
-            .profiles(new String[] {})
+            .profiles(new String[] {
+                // "timeTravel",
+            })
             .properties(Map.of())
             .run(args);
     }
